@@ -2,9 +2,9 @@
 
 # Artyom Koncha
 
-### Backend and systems developer: Python, Rust, C, TypeScript
+### Full-stack developer: Python and FastAPI backends, Rust and C tools, Next.js and Flutter frontends
 
-I build APIs, queues, integrations and data tools that recover from failures on their own, and show you exactly what happened when they can't. Some of the hot paths are in Rust and C, where Python was too slow.
+I build APIs, queues, integrations, data tools and the screens people use to operate them, and make sure they recover from failures on their own and show exactly what happened when they can't. Some hot paths are in Rust and C, where Python was too slow.
 
 [**Send me your task**](mailto:artyom129.x@gmail.com?subject=Project%20estimate&body=Hi%20Artyom%2C%0A%0A1.%20What%20the%20system%20does%3A%0A2.%20What%20goes%20wrong%20or%20what%20you%20need%3A%0A3.%20Deadline%3A%0A%0AThanks) · [Telegram](https://t.me/arttyism) · [LinkedIn](https://www.linkedin.com/in/artyom-python-automation/) · [Portfolio site](https://artyom129.github.io/)
 
@@ -16,6 +16,7 @@ I build APIs, queues, integrations and data tools that recover from failures on 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![C](https://img.shields.io/badge/C11-555555?style=flat-square&logo=c&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -23,7 +24,7 @@ I build APIs, queues, integrations and data tools that recover from failures on 
 
 </div>
 
-I'm Artyom, based in Kazakhstan, and I take on project-based backend work: APIs and background jobs in Python, performance-critical tools in Rust and C, and full-stack apps with Next.js. Everything below is public: open a project, read the code, run it, check the tests.
+I'm Artyom, based in Kazakhstan, and I take on project-based full-stack work: APIs and background jobs in Python, performance-critical tools in Rust and C, and the web and mobile front ends on top, in Next.js and Flutter. Everything below is public: open a project, read the code, run it, check the tests.
 
 ## Which of these is your problem?
 
