@@ -2,9 +2,9 @@
 
 # Artyom Koncha
 
-### Python backend and automation developer
+### Backend and systems developer: Python, Rust, C, TypeScript
 
-I build webhooks, queues, integrations and data pipelines that recover from failures on their own, and show you exactly what happened when they can't.
+I build APIs, queues, integrations and data tools that recover from failures on their own, and show you exactly what happened when they can't. Some of the hot paths are in Rust and C, where Python was too slow.
 
 [**Send me your task**](mailto:artyom129.x@gmail.com?subject=Project%20estimate&body=Hi%20Artyom%2C%0A%0A1.%20What%20the%20system%20does%3A%0A2.%20What%20goes%20wrong%20or%20what%20you%20need%3A%0A3.%20Deadline%3A%0A%0AThanks) · [Telegram](https://t.me/arttyism) · [LinkedIn](https://www.linkedin.com/in/artyom-python-automation/) · [Portfolio site](https://artyom129.github.io/)
 
@@ -15,12 +15,15 @@ I build webhooks, queues, integrations and data pipelines that recover from fail
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C11-555555?style=flat-square&logo=c&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 </div>
 
-I'm Artyom, based in Kazakhstan, and I take on project-based Python backend and automation work. Everything below is public: open a project, read the code, run it, check the tests.
+I'm Artyom, based in Kazakhstan, and I take on project-based backend work: APIs and background jobs in Python, performance-critical tools in Rust and C, and full-stack apps with Next.js. Everything below is public: open a project, read the code, run it, check the tests.
 
 ## Which of these is your problem?
 
@@ -32,6 +35,8 @@ I'm Artyom, based in Kazakhstan, and I take on project-based Python backend and 
 | A data migration or import that has to be right | You get a verdict, a report and a patch plan instead of a row count and a hope | [SyncProof](https://github.com/artyom129/syncproof), [DataDrop-Guardian](https://github.com/artyom129/DataDrop-Guardian) |
 | Your team doing the same work by hand in spreadsheets, PDFs and a CRM | The data is cleaned, validated and routed automatically, and your team works from one dashboard | [Invoice dashboard](https://github.com/artyom129/invoice-document-automation-dashboard), [LeadSignal HQ](https://github.com/artyom129/leadsignal-hq), [RelayDesk](https://github.com/artyom129/RelayDesk-AI-Business-Automation-AI-Integration-Platform) |
 | A booking or scheduling product | Conflicts are caught before they reach a customer, with a mobile client on top | [SlotBridge](https://github.com/artyom129/SlotBridge) |
+| Two exports that must match record by record, fast | A verdict, a diff report and a CI exit code. A 120,000-row check takes seconds | [driftcheck](https://github.com/artyom129/driftcheck) (Rust), [paymatch](https://github.com/artyom129/paymatch) (C core) |
+| Access control or check-in that has to log every attempt | A decision service, a staff console and an audit trail, with migrations checked in CI | [NFC Pass System](https://github.com/artyom129/nfc-pass-system) |
 
 ## Work you can open
 
@@ -76,9 +81,29 @@ I'm Artyom, based in Kazakhstan, and I take on project-based Python backend and 
       <sub>Next.js · FastAPI · 66 tests</sub>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/artyom129/driftcheck"><img src="https://raw.githubusercontent.com/artyom129/driftcheck/main/docs/check.svg" alt="driftcheck output" width="100%"></a>
+      <br><b><a href="https://github.com/artyom129/driftcheck">driftcheck</a></b><br>
+      Reconciles two data exports record by record. A verdict, a diff report and a CI exit code, 159 times faster than the Python tool it was built to match, with the same answers.<br>
+      <sub>Rust · rayon · 40 tests · Linux and Windows CI</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/artyom129/paymatch"><img src="https://raw.githubusercontent.com/artyom129/paymatch/main/docs/screenshots/matched.png" alt="paymatch results" width="100%"></a>
+      <br><b><a href="https://github.com/artyom129/paymatch">paymatch</a></b><br>
+      Links bank payments to the invoices they pay. The matching core is a C11 extension, 119 times faster than the Python version on the hardest cases.<br>
+      <sub>Python · C11 · 50 tests · CI on 3 OS, Python 3.10–3.13</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/artyom129/nfc-pass-system"><img src="https://raw.githubusercontent.com/artyom129/nfc-pass-system/main/docs/screenshots/overview-en.png" alt="NFC Pass System overview" width="100%"></a>
+      <br><b><a href="https://github.com/artyom129/nfc-pass-system">NFC Pass System</a></b><br>
+      Registers NFC cards, decides at the gate whether a card may pass, and logs every attempt. EN, RU and KZ interface.<br>
+      <sub>FastAPI · SQLAlchemy · Alembic · Next.js 15 · PostgreSQL · 48 tests</sub>
+    </td>
+  </tr>
 </table>
 
-Test counts for the other main projects: TenantForge 128, SlotBridge 121, QueueForge 40, CohortSwitch 56, SyncProof 27. Each of them runs in CI on every push, and the latest runs are green.
+Test counts for the other main projects: TenantForge 128, SlotBridge 121, QueueForge 40, CohortSwitch 56, SyncProof 27. The test counts above come from each project's README. Each project runs its tests in CI on every push.
 
 ## How a project goes
 
