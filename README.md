@@ -34,10 +34,12 @@ I'm Artyom, based in Kazakhstan, and I take on project-based full-stack work: AP
 | Background jobs that get stuck or run twice | Duplicate jobs are blocked, failed ones retry on their own, and the queue recovers after a crash | [QueueForge](https://github.com/artyom129/queueforge), [OpsWeave](https://github.com/artyom129/opsweave) |
 | A SaaS that needs accounts, plans and limits | Login, roles, API keys, quotas, billing webhooks and an audit log are in place and tested | [TenantForge](https://github.com/artyom129/tenantforge), [CohortSwitch](https://github.com/artyom129/CohortSwitch) |
 | A data migration or import that has to be right | You get a verdict, a report and a patch plan instead of a row count and a hope | [SyncProof](https://github.com/artyom129/syncproof), [DataDrop-Guardian](https://github.com/artyom129/DataDrop-Guardian) |
-| Your team doing the same work by hand in spreadsheets, PDFs and a CRM | The data is cleaned, validated and routed automatically, and your team works from one dashboard | [Invoice dashboard](https://github.com/artyom129/invoice-document-automation-dashboard), [LeadSignal HQ](https://github.com/artyom129/leadsignal-hq), [RelayDesk](https://github.com/artyom129/RelayDesk-AI-Business-Automation-AI-Integration-Platform) |
+| Your team doing the same work by hand in spreadsheets, PDFs and a CRM | The data is cleaned, validated and routed automatically, and your team works from one dashboard | [Invoice dashboard](https://github.com/artyom129/invoice-document-automation-dashboard), [LeadSignal HQ](https://github.com/artyom129/leadsignal-hq), [RelayDesk](https://github.com/artyom129/relaydesk) |
 | A booking or scheduling product | Conflicts are caught before they reach a customer, with a mobile client on top | [SlotBridge](https://github.com/artyom129/SlotBridge) |
 | Two exports that must match record by record, fast | A verdict, a diff report and a CI exit code. A 120,000-row check takes seconds | [driftcheck](https://github.com/artyom129/driftcheck) (Rust), [paymatch](https://github.com/artyom129/paymatch) (C core) |
 | Access control or check-in that has to log every attempt | A decision service, a staff console and an audit trail, with migrations checked in CI | [NFC Pass System](https://github.com/artyom129/nfc-pass-system) |
+| Stock in 1C does not match Ozon, Wildberries and the shelf | Every product matched by article, barcode or name, every gap priced in rubles, and a file 1C can import | [stockmatch](https://github.com/artyom129/stockmatch) |
+| Logs that repeat the same error a thousand times | A handful of incidents, one alert each, an escalation when nobody picks one up, and a handover note for the next shift | [LogPulse Sentinel](https://github.com/artyom129/logpulse-sentinel) |
 
 ## Work you can open
 
@@ -50,10 +52,10 @@ I'm Artyom, based in Kazakhstan, and I take on project-based full-stack work: AP
       <sub>FastAPI · SQLite · 27 tests</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/artyom129/opsweave"><img src="https://raw.githubusercontent.com/artyom129/artyom129/main/assets/opsweave.jpg" alt="OpsWeave screenshot" width="100%"></a>
-      <br><b><a href="https://github.com/artyom129/opsweave">OpsWeave</a></b><br>
-      Workflow engine with step history, retries and failed runs you can replay once.<br>
-      <sub>FastAPI · SQLite · 17 tests</sub>
+      <a href="https://github.com/artyom129/steppe-fire-radar"><img src="https://raw.githubusercontent.com/artyom129/artyom129/main/assets/steppe.jpg" alt="Steppe Fire Radar map" width="100%"></a>
+      <br><b><a href="https://github.com/artyom129/steppe-fire-radar">Steppe Fire Radar</a></b><br>
+      Satellite fire hotspots in Kazakhstan, a 12-hour wind-driven spread forecast and the villages in its path. Kazakh, Russian, English.<br>
+      <sub>Python · MapLibre · 89 tests</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/artyom129/invoice-document-automation-dashboard"><img src="https://raw.githubusercontent.com/artyom129/artyom129/main/assets/invoice.jpg" alt="Invoice dashboard screenshot" width="100%"></a>
@@ -64,16 +66,16 @@ I'm Artyom, based in Kazakhstan, and I take on project-based full-stack work: AP
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/artyom129/leadsignal-hq"><img src="https://raw.githubusercontent.com/artyom129/artyom129/main/assets/leadsignal.jpg" alt="LeadSignal HQ screenshot" width="100%"></a>
-      <br><b><a href="https://github.com/artyom129/leadsignal-hq">LeadSignal HQ</a></b><br>
-      Scores leads, routes them by keywords and tracks SLA deadlines.<br>
-      <sub>Python · 63 tests</sub>
+      <a href="https://github.com/artyom129/stockmatch"><img src="https://raw.githubusercontent.com/artyom129/artyom129/main/assets/stockmatch.jpg" alt="stockmatch screenshot" width="100%"></a>
+      <br><b><a href="https://github.com/artyom129/stockmatch">stockmatch</a></b><br>
+      Reconciles 1C stock with Ozon, Wildberries and shelf counts. Every gap gets a price in rubles and a correction file for 1C.<br>
+      <sub>FastAPI · Excel · 211 tests</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/artyom129/logpulse-sentinel"><img src="https://raw.githubusercontent.com/artyom129/artyom129/main/assets/logpulse.jpg" alt="LogPulse Sentinel screenshot" width="100%"></a>
+      <a href="https://github.com/artyom129/logpulse-sentinel"><img src="https://raw.githubusercontent.com/artyom129/artyom129/main/assets/logpulse.jpg" alt="LogPulse Sentinel overview" width="100%"></a>
       <br><b><a href="https://github.com/artyom129/logpulse-sentinel">LogPulse Sentinel</a></b><br>
-      Groups noisy log lines into incidents. On the demo logs, 68 events become 6.<br>
-      <sub>Python · 34 tests</sub>
+      Folds repeated log errors into incidents, escalates the ones nobody picked up and sends a shift handover to the chat.<br>
+      <sub>FastAPI · SQLite · 101 tests</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/artyom129/fullstack-poker"><img src="https://raw.githubusercontent.com/artyom129/artyom129/main/assets/poker.jpg" alt="Fullstack Poker screenshot" width="100%"></a>
@@ -105,6 +107,10 @@ I'm Artyom, based in Kazakhstan, and I take on project-based full-stack work: AP
 </table>
 
 Test counts for the other main projects: TenantForge 128, SlotBridge 121, QueueForge 40, CohortSwitch 56, SyncProof 27. The test counts above come from each project's README. Each project runs its tests in CI on every push.
+
+## Notes from the work
+
+- [A Windows volume serial that SQLite could not store](notes/windows-file-ids.md): why a log monitor lost its place on one disk and not on another, and how a test now catches it.
 
 ## How a project goes
 
